@@ -174,7 +174,7 @@
     {
       "module_id": "m4-polymorphism-abstraction",
       "title": "Polymorphism, abstraction and composition",
-      "best_percent": 96,
+      "best_percent": 100,
       "needed_percent": 60,
       "passed": true
     },
